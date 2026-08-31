@@ -13,7 +13,7 @@ export const siteConfig = {
   role: "Software Engineer & AI Developer",
   description:
     "Ahamed Farhan — Software Engineer & AI Developer building AI-powered applications and full stack web systems.",
-  url: "https://project--97e22164-e165-409c-9573-a41b98551ced.lovable.app",
+  url: "https://ahamedfarhan-portfolio.netlify.app/",
   social: {
     github: "https://github.com/Ahamed-Farhan",
     whatsapp: "https://wa.me/919789701882",

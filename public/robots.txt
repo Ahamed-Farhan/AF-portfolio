@@ -14,4 +14,4 @@ User-agent: *
 Allow: /
 Disallow: /design-system
 
-Sitemap: https://project--97e22164-e165-409c-9573-a41b98551ced.lovable.app/sitemap.xml
+Sitemap: https://ahamedfarhan-portfolio.netlify.app/sitemap.xml
